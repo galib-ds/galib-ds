@@ -60,19 +60,19 @@ I regularly practice problem solving on:
 ### Currently Learning
 
 <p>
-<img src="https://skillicons.dev/icons?i=bootstrap,tailwind,react,nextjs,nodejs,django" />
+<img src="https://skillicons.dev/icons?i=fastapi,tailwind,react" />
 </p>
 
 ### Databases
 
 <p>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" />
+<img src="https://skillicons.dev/icons?i=postgres,mongodb" />
 </p>
 
 ### Tools & Environment
 
 <p>
-<img src="https://skillicons.dev/icons?i=linux,vscode,git,github,docker,postman,figma,wordpress" />
+<img src="https://skillicons.dev/icons?i=linux,vscode,git,github,docker,postman,figma" />
 </p>
 
 ---
