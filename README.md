@@ -43,13 +43,13 @@
 
 I actively practice problem-solving and participate in contests on:
 
-<a href="https://leetcode.com/u/galib-ds/" target="_blank">
+<a href="https://leetcode.com/u/galib-ds/">
   <img width="45" height="45" alt="LeetCode" src="https://github.com/user-attachments/assets/868c0d86-cd41-48be-950e-f2c9367ea372" />&nbsp;&nbsp;
 </a>
-<a href="https://codeforces.com/profile/galib-ds" target="_blank">
+<a href="https://codeforces.com/profile/galib-ds">
   <img width="45" height="45" alt="Codeforces" src="https://github.com/user-attachments/assets/45e4b3a0-6e45-4ed0-a1bd-5ce98f7e14fc" />&nbsp;&nbsp;
 </a>
-<a href="https://www.hackerrank.com/profile/contactmegalib" target="_blank">
+<a href="https://www.hackerrank.com/profile/galib_ds">
   <img width="45" height="45" alt="HackerRank" src="https://github.com/user-attachments/assets/99730522-e929-4265-9e7f-a4af031e5962" />
 </a>
 
