@@ -20,7 +20,6 @@
   <a href="https://www.linkedin.com/in/galibds/">
     <img src="https://skillicons.dev/icons?i=linkedin" />&nbsp;&nbsp;
   </a>
-  
   <a href="mailto:contactmegalib@gmail.com">    
     <img src="https://skillicons.dev/icons?i=gmail" />
   </a>
@@ -49,8 +48,8 @@ I actively practice problem-solving and participate in contests on:
 <a href="https://codeforces.com/profile/galib-ds">
   <img width="45" height="45" alt="Codeforces" src="https://github.com/user-attachments/assets/45e4b3a0-6e45-4ed0-a1bd-5ce98f7e14fc" />&nbsp;&nbsp;
 </a>
-<a href="https://www.hackerrank.com/profile/galib_ds">
-  <img width="45" height="45" alt="HackerRank" src="https://github.com/user-attachments/assets/99730522-e929-4265-9e7f-a4af031e5962" />
+<a href="https://www.codechef.com/users/galib_ds">
+  <img width="45" height="45" alt="CodeChef" src="https://github.com/user-attachments/assets/67fec699-9007-4e30-b476-7848f949b8df" />
 </a>
 
 ---
