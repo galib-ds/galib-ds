@@ -15,15 +15,16 @@
 ## 📫 Contact Me:
 
   <a href="https://discord.com/users/1524859058618765315" target="_blank" rel="noopener noreferrer">
-    <img src="https://skillicons.dev/icons?i=discord" alt="Discord Profile" />
+    <img src="https://skillicons.dev/icons?i=discord" alt="Discord" />
   </a>&nbsp;&nbsp;
   <a href="https://wa.me/galib_ds" target="_blank" rel="noopener noreferrer">
-    <img width="50" height="50" alt="whatsapp" src="https://github.com/user-attachments/assets/8898086f-1582-4738-a3b6-86005ae41729" /></a>&nbsp;&nbsp;
+    <img width="50" height="50" alt="whatsapp" src="https://github.com/user-attachments/assets/8898086f-1582-4738-a3b6-86005ae41729" alt="Whatsapp" />
+  </a>&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/galibds/" target="_blank" rel="noopener noreferrer">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
+    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"/>
   </a>&nbsp;&nbsp;
   <a href="mailto:contactmegalib@gmail.com" target="_blank" rel="noopener noreferrer">    
-    <img src="https://skillicons.dev/icons?i=gmail" />
+    <img src="https://skillicons.dev/icons?i=gmail" alt="G-mail"/>
   </a>
 
 ---
@@ -45,11 +46,11 @@
 I actively practice problem-solving and participate in contests on:
 
 <a href="https://leetcode.com/u/galib-ds/">
-  <img width="45" height="45" alt="LeetCode" src="https://github.com/user-attachments/assets/868c0d86-cd41-48be-950e-f2c9367ea372" />&nbsp;&nbsp;
-</a>
+  <img width="45" height="45" alt="LeetCode" src="https://github.com/user-attachments/assets/868c0d86-cd41-48be-950e-f2c9367ea372" />
+</a>&nbsp;&nbsp;
 <a href="https://codeforces.com/profile/galib-ds">
-  <img width="45" height="45" alt="Codeforces" src="https://github.com/user-attachments/assets/45e4b3a0-6e45-4ed0-a1bd-5ce98f7e14fc" />&nbsp;&nbsp;
-</a>
+  <img width="45" height="45" alt="Codeforces" src="https://github.com/user-attachments/assets/45e4b3a0-6e45-4ed0-a1bd-5ce98f7e14fc" />
+</a>&nbsp;&nbsp;
 <a href="https://www.codechef.com/users/galib_ds">
   <img width="45" height="45" alt="CodeChef" src="https://github.com/user-attachments/assets/67fec699-9007-4e30-b476-7848f949b8df" />
 </a>
