@@ -14,13 +14,15 @@
 <!-- ===== CONTACT ===== -->
 ## 📫 Contact Me:
 
-  <a href="https://wa.me/galib_ds">
-    <img width="50" height="50" alt="whatsapp" src="https://github.com/user-attachments/assets/8898086f-1582-4738-a3b6-86005ae41729" />&nbsp;&nbsp;
-  </a>  
-  <a href="https://www.linkedin.com/in/galibds/">
-    <img src="https://skillicons.dev/icons?i=linkedin" />&nbsp;&nbsp;
-  </a>
-  <a href="mailto:contactmegalib@gmail.com">    
+  <a href="https://discord.com/users/1524859058618765315" target="_blank" rel="noopener noreferrer">
+    <img src="https://skillicons.dev/icons?i=discord" alt="Discord Profile" />
+  </a>&nbsp;&nbsp;
+  <a href="https://wa.me/galib_ds" target="_blank" rel="noopener noreferrer">
+    <img width="50" height="50" alt="whatsapp" src="https://github.com/user-attachments/assets/8898086f-1582-4738-a3b6-86005ae41729" /></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/galibds/" target="_blank" rel="noopener noreferrer">
+    <img src="https://skillicons.dev/icons?i=linkedin" />
+  </a>&nbsp;&nbsp;
+  <a href="mailto:contactmegalib@gmail.com" target="_blank" rel="noopener noreferrer">    
     <img src="https://skillicons.dev/icons?i=gmail" />
   </a>
 
