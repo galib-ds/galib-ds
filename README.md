@@ -53,6 +53,9 @@ I actively practice problem-solving and participate in contests on:
 </a>&nbsp;&nbsp;
 <a href="https://www.codechef.com/users/galib_ds">
   <img width="45" height="45" alt="CodeChef" src="https://github.com/user-attachments/assets/67fec699-9007-4e30-b476-7848f949b8df" />
+</a>&nbsp;&nbsp;
+<a href="https://atcoder.jp/users/galib_ds">
+  <img width="45" height="45" alt="AtCoder" src="https://github.com/user-attachments/assets/d6194da1-68b5-4f83-9df5-a8c76268071b" />
 </a>
 
 ---
