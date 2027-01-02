@@ -72,7 +72,7 @@ I actively practice problem-solving and participate in contests on:
 <img src="https://skillicons.dev/icons?i=postgres,mongodb&theme=dark" alt="Databases" />
 
 **Tools & Environment**  
-<img src="https://skillicons.dev/icons?i=linux,vscode,git,github,docker,postman,figma&theme=dark" alt="Tools" />
+<img src="https://skillicons.dev/icons?i=linux,windows,vscode,git,github,docker,postman,figma&theme=dark" alt="Tools" />
 
 <!-- ===== FOOTER ===== -->
 <div align="center">
